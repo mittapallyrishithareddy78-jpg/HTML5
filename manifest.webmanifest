@@ -1,0 +1,16 @@
+{
+  "name": "Personal Portfolio of Rishitha Reddy",
+  "short_name": "Rishitha",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0059ff",
+  "description": "A professional portfolio website showcasing projects, experience, and accessible design.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
